@@ -49,18 +49,19 @@ A secured monitoring dashboard displaying:
 - API response times
 - Application errors and logs
 
-![alt text](image.png)
+
+## Project Documentation
+
+- [Project Master Context](PROJECT_MASTER_CONTEXT.md)
+- [Project Progress](PROJECT_PROGRESS.md)
 
 ## Project Status
 
-Status: In Development
+**Status:** In Development
 
-Current Phase: Azure Infrastructure Automation using Bicep.
+**Current Phase:** Azure Infrastructure Automation using Bicep.
 
 ## Project Repositories
 
-Infrastructure:
-cloud-native-platform-infra
-
-Application:
-cloud-native-platform-app
+- **Infrastructure:** cloud-native-platform-infra
+- **Application:** cloud-native-platform-app
