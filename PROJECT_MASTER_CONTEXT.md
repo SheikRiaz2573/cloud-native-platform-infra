@@ -47,5 +47,14 @@ These are acceptance criteria, not currently deployed URLs. Choose actual DNS/ho
 ## Timebox
 Target roughly 17–20 working days at 4 focused hours/day (68–80 hours), subject to Azure quotas, cost, and troubleshooting. Prioritize the two URLs and working monitoring over optional enhancements.
 
-## Handover instructions for a new Copilot conversation
-Read this file and `PROJECT_PROGRESS.md` together. The progress file contains the latest verified status. Ask for current `git status` or Azure output if needed, and continue from the next uncompleted step. Do not assume historical Azure resources still exist.
+## Project Continuity and Documentation
+
+Project objectives, architecture decisions, and
+implementation milestones are maintained through
+version-controlled documentation.
+
+PROJECT_PROGRESS.md records verified implementation
+progress, technical challenges, and upcoming activities.
+
+Infrastructure changes are validated against the
+actual Azure environment before deployment.
