@@ -42,5 +42,6 @@ terraform.rc
 # Optional: ignore plan files saved before destroying Terraform configuration
 # Uncomment the line below if you want to ignore planout files.
 # planout
-# Ignore generated ARM JSON
+# Ignore generated ARM JSON templates
 /bicep/main.json
+/modules/network.json
